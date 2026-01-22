@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<phpdoc>
+    <title>Documentación ejercicio_114.php</title>
+    <parser>
+        <target>docs</target>
+        <encoding>utf8</encoding>
+        <default-package-name>Ejercicios</default-package-name>
+    </parser>
+    <transformer>
+        <target>docs</target>
+    </transformer>
+    <transformations>
+        <transformation>
+            <transformer>clean</transformer>
+        </transformation>
+        <transformation>
+            <transformer>elements</transformer>
+        </transformation>
+    </transformations>
+    <files>
+        <file>ejercicio_114.php</file>
+    </files>
+    <version number="1.0.0">Documentación del ejercicio 114 - Envío de correo con adjuntos</version>
+</phpdoc>
+
